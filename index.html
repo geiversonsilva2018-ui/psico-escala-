@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Escalas Clínicas – Fase 1</title>
+<title>Escalas Clínicas – versão 2026.11.25</title>
 <style>
 :root{--bg:#fff;--fg:#14202b;--pri:#0b4f8a;--priT:#fff;--bd:#5d6b78;--card:#f1f5f9;--al:#8a1111;--alb:#fde8e8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171e;--fg:#f1f5f9;--pri:#8cc4ff;--priT:#06223d;--bd:#9aaab8;--card:#1a2530;--al:#ffb4b4;--alb:#3a1717}}
@@ -183,7 +183,7 @@ return `<article class="card"><h2 id="rt" tabindex="-1">Relatório: ${nomeC(r.s)
 /* ===== PAINEL ===== */
 const TABS=['Escalas','Psicoeducação','Pacientes e Prontuário','Ingestão','Configurações'];
 function panel(){
-app.innerHTML=`<header><h1>Painel do Psicólogo</h1><p>Escalas, prontuário e acompanhamento</p></header><main><nav aria-label="Seções do painel"><div role="tablist">${TABS.map((t,i)=>`<button role="tab" id="tab${i}" aria-controls="pn${i}" aria-selected="${i===0}">${t}</button>`).join('')}</div></nav>
+app.innerHTML=`<header><h1>Painel do Psicólogo</h1><p>Escalas, prontuário e acompanhamento. Versão 2026.11.25.</p></header><main><nav aria-label="Seções do painel"><div role="tablist">${TABS.map((t,i)=>`<button role="tab" id="tab${i}" aria-controls="pn${i}" aria-selected="${i===0}">${t}</button>`).join('')}</div></nav>
 <section role="tabpanel" id="pn0" aria-labelledby="tab0"><h2>Escalas</h2>
 <div id="cfgaviso"></div>
 <div role="group" aria-label="Filtrar por categoria clínica" class="chips" id="chips"></div><label for="bq">Buscar escala por nome ou sigla</label><input id="bq" type="search"><ul id="cat"></ul><div id="bt"></div><div id="out"></div></section>
